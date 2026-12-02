@@ -34,7 +34,7 @@ I build AI-powered Shopify apps used by 50K+ merchants at **Avada Commerce**. Ri
 | Project | What it is |
 | --- | --- |
 | [**MacKit**](https://github.com/Truong62/clean-macos) | Native macOS app in Swift: disk cleanup, clean uninstalls, screen recording, clipboard history, port and job viewer. [Website](https://truong62.github.io/clean-macos/) |
-| [**AWS DVA-C02 guide**](https://github.com/Truong62/aws-dva-c02) | 50-lesson Vietnamese study guide for the AWS Certified Developer – Associate exam. [Read online](https://aws-dva-c02-three.vercel.app) |
+| [**Markloop**](https://github.com/Truong62/markloop-archive) | Prototype review platform: reviewers pin feedback on HTML prototypes and the user's own AI agent fixes it over MCP. Co-built with a small team in React, NestJS and PostgreSQL, with an AWS serverless design. |
 
 ### Stack
 
